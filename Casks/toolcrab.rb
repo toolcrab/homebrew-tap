@@ -1,6 +1,6 @@
 cask "toolcrab" do
-  version "0.2.2"
-  sha256 "4770eb190684ddcfead07aafa192ed5e52b19ffce87a500b6f09d88855e2e602"
+  version "0.3.0"
+  sha256 "84b489f3dc5d28f30147d80693a1e47cfa3109a686e1616449a22c320be6b4fd"
 
   url "https://github.com/toolcrab/toolcrab/releases/download/v#{version}/Toolcrab-#{version}-macos-arm64.dmg"
   name "Toolcrab"
